@@ -1,5 +1,10 @@
 # Multi-Tenant AI Booking & Support Agent — Demo
 
+## Live demo
+
+https://upwork-demo-w1323-m-senior-ai-engin.vercel.app
+
+
 A single-page Next.js (App Router) prototype of a multi-tenant AI front-desk agent. One agent serves two seeded
 businesses, **Luma Hair Studio** (salon) and **Brightside Dental** (clinic). For each message it:
 
